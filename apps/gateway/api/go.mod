@@ -2,6 +2,8 @@ module api
 
 go 1.25.0
 
+replace github.com/son1258/go_system/user-rpc => ../user-rpc
+
 require github.com/zeromicro/go-zero v1.10.0
 
 require (

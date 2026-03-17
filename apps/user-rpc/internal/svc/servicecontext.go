@@ -1,8 +1,8 @@
 package svc
 
 import (
-	"github.com/son1258/go_system/user-rpc/internal/config"
-	"github.com/son1258/go_system/user-rpc/internal/model"
+	"github.com/son1258/go_system/apps/user-rpc/internal/config"
+	"github.com/son1258/go_system/apps/user-rpc/internal/model"
 
 	"github.com/zeromicro/go-zero/core/stores/sqlx"
 )

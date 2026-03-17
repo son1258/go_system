@@ -7,7 +7,7 @@ package userclient
 import (
 	"context"
 
-	"github.com/son1258/go_system/user-rpc/user"
+	"github.com/son1258/go_system/apps/user-rpc/user"
 
 	"github.com/zeromicro/go-zero/zrpc"
 	"google.golang.org/grpc"
