@@ -1,4 +1,7 @@
 Name: user.rpc
 ListenOn: 0.0.0.0:8080
-
+Etcd:
+  Hosts:
+    - 127.0.0.1:2379
+  Key: user.rpc
 DataSource: root:Thisisdatabase2025@tcp(localhost:3306)/go_system?parseTime=true&loc=Local&multiStatements=true
