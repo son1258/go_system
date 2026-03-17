@@ -3,8 +3,8 @@ package logic
 import (
 	"context"
 
-	"user-rpc/internal/svc"
-	"user-rpc/user"
+	"github.com/son1258/go_system/user-rpc/internal/svc"
+	"github.com/son1258/go_system/user-rpc/user"
 
 	"github.com/zeromicro/go-zero/core/logx"
 )

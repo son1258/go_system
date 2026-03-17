@@ -7,9 +7,9 @@ package server
 import (
 	"context"
 
-	"user-rpc/internal/logic"
-	"user-rpc/internal/svc"
-	"user-rpc/user"
+	"github.com/son1258/go_system/user-rpc/internal/logic"
+	"github.com/son1258/go_system/user-rpc/internal/svc"
+	"github.com/son1258/go_system/user-rpc/user"
 )
 
 type UserServer struct {

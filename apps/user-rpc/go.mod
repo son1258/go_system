@@ -1,4 +1,4 @@
-module user-rpc
+module github.com/son1258/go_system/user-rpc
 
 go 1.25.0
 

@@ -4,10 +4,10 @@ import (
 	"flag"
 	"fmt"
 
-	"user-rpc/internal/config"
-	"user-rpc/internal/server"
-	"user-rpc/internal/svc"
-	"user-rpc/user"
+	"github.com/son1258/go_system/user-rpc/internal/config"
+	"github.com/son1258/go_system/user-rpc/internal/server"
+	"github.com/son1258/go_system/user-rpc/internal/svc"
+	"github.com/son1258/go_system/user-rpc/user"
 
 	"github.com/zeromicro/go-zero/core/conf"
 	"github.com/zeromicro/go-zero/core/service"

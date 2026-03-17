@@ -9,7 +9,6 @@ import (
 
 type ServiceContext struct {
 	Config config.Config
-
 }
 
 func NewServiceContext(c config.Config) *ServiceContext {
