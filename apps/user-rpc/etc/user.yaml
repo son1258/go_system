@@ -1,0 +1,4 @@
+Name: user.rpc
+ListenOn: 0.0.0.0:8080
+
+DataSource: root:Thisisdatabase2025@tcp(localhost:3306)/go_system?parseTime=true&loc=Local&multiStatements=true

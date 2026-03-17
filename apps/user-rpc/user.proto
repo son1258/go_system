@@ -1,0 +1,29 @@
+syntax = "proto3";
+
+package user;
+
+option go_package = "./user";
+
+message RegisterReq {
+    string username = 1;
+    string password = 2;
+}
+
+message RegisterResp {
+    int64 id = 1;
+}
+
+message LoginReq {
+    string username = 1;
+    string password = 2;
+}
+
+message LoginResp {
+    int64 id = 1;
+    string username = 2;
+}
+
+service User {
+    rpc Register(RegisterReq) returns (RegisterResp);
+    rpc Login(LoginReq) returns (LoginResp);
+}
